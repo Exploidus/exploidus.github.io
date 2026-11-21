@@ -394,6 +394,16 @@ h1 em, h2 em, h3 em { font-style: italic; color: var(--accent-ink); }
 .person .tags { margin-bottom: 26px; }
 .person .cta { margin: 0; }
 
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3.5vw, 40px);
+  margin-top: clamp(28px, 3.5vw, 44px);
+}
+@media (max-width: 860px) {
+  .leadership-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* ---------- footer ---------- */
 .foot { background: var(--panel); color: var(--panel-ink); padding: clamp(56px, 7vw, 100px) 0 0; overflow: hidden; }
 .foot-grid { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: clamp(28px, 4vw, 64px); padding-bottom: clamp(44px, 6vw, 80px); }
