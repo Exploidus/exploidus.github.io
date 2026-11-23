@@ -116,7 +116,8 @@
         "name": "browser_engine",
         "operatingSystem": "Cross-platform",
         "applicationCategory": "BrowserApplication",
-        "description": "Modular, security-first web browser engine in pure Rust featuring custom DOM, CSSOM, JS VM, and wgpu compositor.",
+        "softwareVersion": "0.5.0",
+        "description": "Modular, security-first web browser engine in pure Rust featuring custom DOM, CSSOM cascade with CSS variables, JS VM, and wgpu hardware compositor.",
         "url": "https://github.com/rahadbhuiya/browser_engine"
       },
       {
@@ -542,12 +543,12 @@
           </article>
 
           <article class="entry" id="browser_engine" data-g="labs runtime">
-            <div class="entry-side"><span class="idx">P—08</span><span class="cat">Sandboxed Web Runtime</span><a class="tlink" href="https://github.com/rahadbhuiya/browser_engine" target="_blank" rel="noopener">v0.1.0 Prototype <i class="arr"></i></a></div>
+            <div class="entry-side"><span class="idx">P—08</span><span class="cat">GPU Web Engine</span><a class="tlink" href="https://github.com/rahadbhuiya/browser_engine" target="_blank" rel="noopener">v0.5.0 Milestone 4 <i class="arr"></i></a></div>
             <div>
-              <h3>browser_engine</h3>
-              <p class="tagline">Modular Memory-Safe Web Rendering Engine in Pure Rust</p>
-              <p class="d">High-performance web browser engine built from first principles in Rust. Implements an explicit document object model tree, a CSSOM style cascade resolver, RFC 6265 cookie state machine, and a hardware-accelerated GPU compositor using wgpu. Designed for isolated embedded web views, secure sandboxed execution, and kernel-audited HTTP networking.</p>
-              <div class="tags"><span class="tag a">Pure Rust</span><span class="tag ok">Custom DOM &amp; CSSOM</span><span class="tag">wgpu Hardware Compositor</span><span class="tag">Embedded Web Runtime</span></div>
+              <h3>Kestrel (browser_engine)</h3>
+              <p class="tagline">GPU-Accelerated Web Rendering &amp; Layout Engine in Pure Rust</p>
+              <p class="d">High-performance, modular web rendering engine built from first principles in pure Rust. Features a handwritten HTML tokenizer, arena-based DOM tree, CSSOM cascade resolver with CSS Custom Properties (var()), attribute selectors, standard HTML5 user-agent stylesheet, and a GPU-accelerated hardware compositor powered by wgpu. Validated with 124 passing unit tests.</p>
+              <div class="tags"><span class="tag a">Pure Rust</span><span class="tag ok">wgpu Hardware Compositor</span><span class="tag">CSS Variables (var)</span><span class="tag">124 Passing Tests</span><span class="tag">Embedded Web Runtime</span></div>
               <div class="cmd"><code>git clone https://github.com/rahadbhuiya/browser_engine.git</code><button type="button" data-copy="git clone https://github.com/rahadbhuiya/browser_engine.git">Copy</button></div>
             </div>
           </article>
