@@ -33,7 +33,7 @@
         <a href="index.html#licensing">Enterprise</a>
       </nav>
       <div class="nav-act">
-        <a class="btn sm pri" href="index.html">Back to Sovereign Core <i class="arr l"></i></a>
+        <a class="btn sm pri" href="index.html">Back to Exploidus <i class="arr l"></i></a>
         <button class="icon-btn" type="button" id="themeBtn" aria-label="Toggle light / dark theme">
           <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="10" r="6.5"/><path d="M10 3.5v13"/><path d="M10 3.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>
         </button>
@@ -51,7 +51,7 @@
     <a class="big" href="contributions.html">Upstream Record <i class="arr"></i></a>
     <a class="big" href="index.html#company">Company <i class="arr"></i></a>
     <a class="big" href="index.html#licensing">Enterprise <i class="arr"></i></a>
-    <a class="btn pri block" href="index.html">Back to Sovereign Core</a>
+    <a class="btn pri block" href="index.html">Back to Exploidus</a>
   </div>
 
   <main id="main">
@@ -59,13 +59,13 @@
       <div class="wrap">
         <div class="crumb lbl"><a href="index.html">Exploidus</a><span>/</span><b>Upstream Engineering Record</b></div>
         <h1>External contributions and <em>root-cause</em> analyses</h1>
-        <p class="lead">In addition to sovereign native engines, Exploidus actively audits critical upstream ecosystems, identifies edge-case protocol regressions, and submits production patches to foundational software frameworks including Linux NVMe storage tooling (11 merged PRs), NASA flight software, Microsoft VS Code, Subsurface, and the Linux kernel.</p>
+        <p class="lead">Alongside our own engines, Exploidus audits upstream open-source codebases, tracks down edge-case protocol and safety bugs, and submits patches to foundational projects including Linux NVMe storage tooling (13 merged PRs), NASA flight software, Microsoft VS Code, Subsurface, and the Linux kernel.</p>
       </div>
     </section>
 
     <section class="figs" aria-label="Record summary">
       <div class="wrap figs-grid four">
-        <div class="fig"><div class="fig-v">17</div><p class="fig-d">Patches officially merged upstream</p></div>
+        <div class="fig"><div class="fig-v">19</div><p class="fig-d">Patches officially merged upstream</p></div>
         <div class="fig"><div class="fig-v">5</div><p class="fig-d">Foundational open source upstream projects</p></div>
         <div class="fig"><div class="fig-v">100%</div><p class="fig-d">Acceptance rate across all documented case studies</p></div>
         <div class="fig"><div class="fig-v">35</div><p class="fig-d">Multi-platform CI pipelines covered by the Subsurface harness</p></div>
@@ -75,13 +75,13 @@
     <section class="sec" style="border-top:0;padding-bottom:0">
       <div class="wrap">
         <div class="chips" role="group" aria-label="Filter case studies">
-          <button class="chip" type="button" data-f="all" aria-pressed="true">All Officially Merged<i>17</i></button>
+          <button class="chip" type="button" data-f="all" aria-pressed="true">All Officially Merged<i>19</i></button>
         </div>
       </div>
     </section>
 
     <div class="wrap ledger">
-      <nav class="toc" aria-label="Case studies"><span class="lbl">Index</span><a href="#patch-scx-ready" data-g="merged"><span>Patch v2</span><span>Linux Kernel</span></a><a href="#pr-nvme-hardening" data-g="merged"><span>3× PR Series</span><span>Linux NVMe</span></a><a href="#pr-4396" data-g="merged"><span>PR #4396</span><span>Linux NVMe</span></a><a href="#pr-4397" data-g="merged"><span>PR #4397</span><span>Linux NVMe</span></a><a href="#pr-nvme-cloud" data-g="merged"><span>3× PR Series</span><span>Linux NVMe Cloud</span></a><a href="#pr-nvme-accel" data-g="merged"><span>3× PR Series</span><span>Linux NVMe DPU &amp; Sec</span></a><a href="#pr-6226" data-g="merged"><span>PR #6226</span><span>F Prime</span></a><a href="#pr-6143" data-g="merged"><span>PR #6143</span><span>F Prime</span></a><a href="#pr-341565" data-g="merged"><span>PR #341565</span><span>VS Code</span></a><a href="#pr-5071" data-g="merged"><span>PR #5071</span><span>Subsurface</span></a><a href="#pr-5055" data-g="merged"><span>PR #5055</span><span>Subsurface</span></a></nav>
+      <nav class="toc" aria-label="Case studies"><span class="lbl">Index</span><a href="#patch-scx-ready" data-g="merged"><span>Patch v2</span><span>Linux Kernel</span></a><a href="#pr-4463" data-g="merged"><span>PR #4463</span><span>Linux NVMe Keys</span></a><a href="#pr-4448" data-g="merged"><span>PR #4448</span><span>Linux NVMe Dera</span></a><a href="#pr-nvme-hardening" data-g="merged"><span>3× PR Series</span><span>Linux NVMe</span></a><a href="#pr-4396" data-g="merged"><span>PR #4396</span><span>Linux NVMe</span></a><a href="#pr-4397" data-g="merged"><span>PR #4397</span><span>Linux NVMe</span></a><a href="#pr-nvme-cloud" data-g="merged"><span>3× PR Series</span><span>Linux NVMe Cloud</span></a><a href="#pr-nvme-accel" data-g="merged"><span>3× PR Series</span><span>Linux NVMe DPU &amp; Sec</span></a><a href="#pr-6226" data-g="merged"><span>PR #6226</span><span>F Prime</span></a><a href="#pr-6143" data-g="merged"><span>PR #6143</span><span>F Prime</span></a><a href="#pr-341565" data-g="merged"><span>PR #341565</span><span>VS Code</span></a><a href="#pr-5071" data-g="merged"><span>PR #5071</span><span>Subsurface</span></a><a href="#pr-5055" data-g="merged"><span>PR #5055</span><span>Subsurface</span></a></nav>
       <div>
         <article class="case rv" id="patch-scx-ready" data-g="merged">
           <div class="case-top"><span class="status">Officially merged upstream</span><a class="tlink" href="https://lore.kernel.org/sched-ext/20261106180353.457-1-rahadbhuiya2021@gmail.com/" target="_blank" rel="noopener">lore.kernel.org Archive <i class="arr ne"></i></a></div>
@@ -89,6 +89,20 @@
           <div class="proj">Linux Kernel · sched_ext</div>
           <p>Tasks in the SCX_TASK_READY state remain attached to a scheduler but outside the ext scheduling class (such as RT/DL tasks, or non-SCHED_EXT tasks under a partial switch). BPF schedulers update their dsq_vtime and slice during operations like cgroup movements. Previously, __scx_disable_and_exit_task() broke out of the state switch without invoking scx_reset_task_fields(), leaving stale timing fields uncleared across migrations between sub-schedulers. The patch adds scx_reset_task_fields() to the SCX_TASK_READY exit path to ensure managed scheduling fields are properly cleared.</p>
           <dl><dt>Target Tree</dt><dd>sched_ext/for-7.4-fixes (Linux 7.4 release tree)</dd><dt>Fixes</dt><dd>5771e79e461e ("sched_ext: Reset dsq_vtime and slice when a task leaves SCX")</dd><dt>Status</dt><dd>Applied to upstream tree</dd><dt>Technical Surface</dt><dd>Added missing state cleanup call in kernel/sched/ext/ext.c to prevent stale vtime carry-over during task migrations.</dd></dl>
+        </article>
+        <article class="case rv" id="pr-4463" data-g="merged">
+          <div class="case-top"><span class="status">Officially merged upstream</span><a class="tlink" href="https://github.com/linux-nvme/nvme-cli/pull/4463" target="_blank" rel="noopener">Pull Request #4463 <i class="arr ne"></i></a></div>
+          <h2>Linux NVMe: Hardened Keyfile Permissions and Descriptor Handling</h2>
+          <div class="proj">Linux · nvme-cli</div>
+          <p>When exporting NVMe TLS/authentication keys via <code>nvme keys export --keyfile</code>, creating the output file with default umask permissions and unguarded descriptor paths risked exposing private key material to other local users on shared hosts. This patch hardens keyfile creation with restrictive file permissions and safer descriptor handling before writing key bytes.</p>
+          <dl><dt>Target Repository</dt><dd>linux-nvme/nvme-cli (master branch)</dd><dt>Status</dt><dd>Merged into upstream master tree</dd><dt>Technical Surface</dt><dd>Hardened file permissions and descriptor lifecycle in <code>nvme keys export --keyfile</code>.</dd></dl>
+        </article>
+        <article class="case rv" id="pr-4448" data-g="merged">
+          <div class="case-top"><span class="status">Officially merged upstream</span><a class="tlink" href="https://github.com/linux-nvme/nvme-cli/pull/4448" target="_blank" rel="noopener">Pull Request #4448 <i class="arr ne"></i></a></div>
+          <h2>Linux NVMe: Mock Integration Tests for Dera NVMe Plugin</h2>
+          <div class="proj">Linux · nvme-cli</div>
+          <p>Continuing work under upstream Issue #4321 to eliminate physical hardware dependencies in CI, this PR adds automated mock controller test coverage for the Dera enterprise NVMe plugin (<code>nvme dera</code>), verifying command dispatch and telemetry output formatting in headless test runs.</p>
+          <dl><dt>Target Repository</dt><dd>linux-nvme/nvme-cli (master branch)</dd><dt>Status</dt><dd>Merged into upstream master tree</dd><dt>Technical Surface</dt><dd>Added mock controller tests and Meson build wiring under <code>tests/cli/dera/</code>.</dd></dl>
         </article>
         <article class="case rv" id="pr-nvme-hardening" data-g="merged">
           <div class="case-top"><span class="status">Officially merged upstream</span><a class="tlink" href="https://github.com/linux-nvme/nvme-cli/pulls?q=is%3Apr+author%3Arahadbhuiya+is%3Amerged" target="_blank" rel="noopener">PRs #4391, #4393 &amp; #4395 <i class="arr ne"></i></a></div>
@@ -169,7 +183,7 @@
       <div class="foot-grid three">
         <div>
           <a href="index.html" class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 5h28M2 27h28" stroke="currentColor" stroke-width="5"/><path d="M2 16h17" stroke="var(--panel-accent)" stroke-width="5"/></svg>Exploidus</a>
-          <p>Exploidus Labs engineers sovereign high-integrity infrastructure, deterministic state estimation, kernel cyber defense, and distributed computing foundations.</p>
+          <p>Exploidus Labs builds deterministic state estimation, kernel cyber defense, and low-level systems software in Rust and C.</p>
         </div>
         <div><h5>Explore</h5><ul>
           <li><a href="index.html">Return to Main System Architecture</a></li>
@@ -183,7 +197,7 @@
       </div>
     </div>
     <div class="foot-mark" aria-hidden="true">&nbsp;Exploidus</div>
-    <div class="wrap"><div class="foot-base"><span>&copy; 2026 Exploidus Labs. Sovereign engineering by Rahad Bhuiya &amp; Ariyan.</span><a href="index.html">Return to Main System Architecture</a></div></div>
+    <div class="wrap"><div class="foot-base"><span>&copy; 2026 Exploidus Labs. Built by Rahad Bhuiya &amp; Ariyan.</span><a href="index.html">Return to Main System Architecture</a></div></div>
   </footer>
 
   <script src="assets/js/main.js" defer></script>
