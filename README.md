@@ -25,4 +25,4 @@ Exploidus engineers deterministic, zero-allocation state estimation, line-rate e
 
 Architected and maintained by **Rahad Bhuiya** ([@rahadbhuiya](https://github.com/rahadbhuiya)).  
 All core modules are dual-licensed under open-source copyleft (GNU AGPLv3) and commercial enterprise terms.  
-Enterprise pilots and bespoke defense GNC contracts: `rahadbhuiya2021@gmail.com`.
+Enterprise pilots and bespoke defense GNC contracts: `contact@exploidus.com`.

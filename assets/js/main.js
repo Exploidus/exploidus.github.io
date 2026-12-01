@@ -81,7 +81,7 @@
       var name = v('#pilotName'), org = v('#pilotOrg');
       var subject = encodeURIComponent('[Exploidus Enterprise Pilot] - ' + org + ' (' + name + ')');
       var body = encodeURIComponent('Name: ' + name + '\nOrganization: ' + org + '\nEmail: ' + v('#pilotEmail') + '\nDomain: ' + v('#pilotDivision') + '\n\nObjectives:\n' + v('#pilotMsg'));
-      location.href = 'mailto:rahadbhuiya2021@gmail.com?subject=' + subject + '&body=' + body;
+      location.href = 'mailto:contact@exploidus.com?subject=' + subject + '&body=' + body;
       close();
     });
   }
