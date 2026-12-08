@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Upstream Engineering Case Studies | Exploidus</title>
-  <meta name="description" content="Technical record of upstream open source contributions, bug investigations, and kernel patches authored by Exploidus and Rahad Bhuiya across Bitcoin Core, NASA, Microsoft, Subsurface, and Linux.">
+  <meta name="description" content="Technical record of upstream open source contributions, bug investigations, and kernel patches authored by Exploidus and Rahad Bhuiya across Aya (Rust eBPF), Bitcoin Core, NASA, Microsoft, Subsurface, and Linux.">
   <link rel="canonical" href="https://exploidus.com/contributions.html">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#EFECE4" media="(prefers-color-scheme: light)">
@@ -59,14 +59,14 @@
       <div class="wrap">
         <div class="crumb lbl"><a href="index.html">Exploidus</a><span>/</span><b>Upstream Engineering Record</b></div>
         <h1>External contributions and <em>root-cause</em> analyses</h1>
-        <p class="lead">Alongside our own engines, Exploidus audits upstream open-source codebases, tracks down edge-case protocol and safety bugs, and submits patches to foundational projects including Bitcoin Core, Linux NVMe storage tooling (13 merged PRs), NASA flight software, Microsoft VS Code, Subsurface, and the Linux kernel.</p>
+        <p class="lead">Alongside our own engines, Exploidus audits upstream open-source codebases, tracks down edge-case protocol and safety bugs, and submits patches to foundational projects including Aya (Rust eBPF), Bitcoin Core, Linux NVMe storage tooling (13 merged PRs), NASA flight software, Microsoft VS Code, Subsurface, and the Linux kernel.</p>
       </div>
     </section>
 
     <section class="figs" aria-label="Record summary">
       <div class="wrap figs-grid four">
-        <div class="fig"><div class="fig-v">20</div><p class="fig-d">Patches officially merged upstream</p></div>
-        <div class="fig"><div class="fig-v">6</div><p class="fig-d">Foundational open source upstream projects</p></div>
+        <div class="fig"><div class="fig-v">21</div><p class="fig-d">Patches officially merged upstream</p></div>
+        <div class="fig"><div class="fig-v">7</div><p class="fig-d">Foundational open source upstream projects</p></div>
         <div class="fig"><div class="fig-v">100%</div><p class="fig-d">Acceptance rate across all documented case studies</p></div>
         <div class="fig"><div class="fig-v">35</div><p class="fig-d">Multi-platform CI pipelines covered by the Subsurface harness</p></div>
       </div>
@@ -75,14 +75,21 @@
     <section class="sec" style="border-top:0;padding-bottom:0">
       <div class="wrap">
         <div class="chips" role="group" aria-label="Filter case studies">
-          <button class="chip" type="button" data-f="all" aria-pressed="true">All Officially Merged<i>20</i></button>
+          <button class="chip" type="button" data-f="all" aria-pressed="true">All Officially Merged<i>21</i></button>
         </div>
       </div>
     </section>
 
     <div class="wrap ledger">
-      <nav class="toc" aria-label="Case studies"><span class="lbl">Index</span><a href="#pr-36800" data-g="merged"><span>PR #36800</span><span>Bitcoin Core</span></a><a href="#patch-scx-ready" data-g="merged"><span>Patch v2</span><span>Linux Kernel</span></a><a href="#pr-4463" data-g="merged"><span>PR #4463</span><span>Linux NVMe Keys</span></a><a href="#pr-4448" data-g="merged"><span>PR #4448</span><span>Linux NVMe Dera</span></a><a href="#pr-nvme-hardening" data-g="merged"><span>3× PR Series</span><span>Linux NVMe</span></a><a href="#pr-4396" data-g="merged"><span>PR #4396</span><span>Linux NVMe</span></a><a href="#pr-4397" data-g="merged"><span>PR #4397</span><span>Linux NVMe</span></a><a href="#pr-nvme-cloud" data-g="merged"><span>3× PR Series</span><span>Linux NVMe Cloud</span></a><a href="#pr-nvme-accel" data-g="merged"><span>3× PR Series</span><span>Linux NVMe DPU &amp; Sec</span></a><a href="#pr-6226" data-g="merged"><span>PR #6226</span><span>F Prime</span></a><a href="#pr-6143" data-g="merged"><span>PR #6143</span><span>F Prime</span></a><a href="#pr-341565" data-g="merged"><span>PR #341565</span><span>VS Code</span></a><a href="#pr-5071" data-g="merged"><span>PR #5071</span><span>Subsurface</span></a><a href="#pr-5055" data-g="merged"><span>PR #5055</span><span>Subsurface</span></a></nav>
+      <nav class="toc" aria-label="Case studies"><span class="lbl">Index</span><a href="#pr-1771" data-g="merged"><span>PR #1771</span><span>Aya (eBPF)</span></a><a href="#pr-36800" data-g="merged"><span>PR #36800</span><span>Bitcoin Core</span></a><a href="#patch-scx-ready" data-g="merged"><span>Patch v2</span><span>Linux Kernel</span></a><a href="#pr-4463" data-g="merged"><span>PR #4463</span><span>Linux NVMe Keys</span></a><a href="#pr-4448" data-g="merged"><span>PR #4448</span><span>Linux NVMe Dera</span></a><a href="#pr-nvme-hardening" data-g="merged"><span>3× PR Series</span><span>Linux NVMe</span></a><a href="#pr-4396" data-g="merged"><span>PR #4396</span><span>Linux NVMe</span></a><a href="#pr-4397" data-g="merged"><span>PR #4397</span><span>Linux NVMe</span></a><a href="#pr-nvme-cloud" data-g="merged"><span>3× PR Series</span><span>Linux NVMe Cloud</span></a><a href="#pr-nvme-accel" data-g="merged"><span>3× PR Series</span><span>Linux NVMe DPU &amp; Sec</span></a><a href="#pr-6226" data-g="merged"><span>PR #6226</span><span>F Prime</span></a><a href="#pr-6143" data-g="merged"><span>PR #6143</span><span>F Prime</span></a><a href="#pr-341565" data-g="merged"><span>PR #341565</span><span>VS Code</span></a><a href="#pr-5071" data-g="merged"><span>PR #5071</span><span>Subsurface</span></a><a href="#pr-5055" data-g="merged"><span>PR #5055</span><span>Subsurface</span></a></nav>
       <div>
+        <article class="case rv" id="pr-1771" data-g="merged">
+          <div class="case-top"><span class="status">Officially merged upstream</span><a class="tlink" href="https://github.com/aya-rs/aya/pull/1771" target="_blank" rel="noopener">Pull Request #1771 <i class="arr ne"></i></a></div>
+          <h2>Aya (Rust eBPF): Preserve Explicit 4-Byte DEVMAP/CPUMAP Value Size</h2>
+          <div class="proj">Aya · Rust eBPF Library (XDP Maps)</div>
+          <p>Aya previously promoted explicit 4-byte <code>DEVMAP</code>, <code>DEVMAP_HASH</code>, and <code>CPUMAP</code> declarations to 8 bytes on supporting kernels, which caused the BPF verifier to accept invalid offset-4 reads that <code>libbpf</code> and <code>cilium/ebpf</code> reject. This PR preserves explicit 4-byte ELF declarations (only downgrading unsupported 8-byte declarations), deduplicates XDP map layout validation, validates pinned map value sizes against ELF definitions, and adds 4-byte and pinned-mismatch kernel integration tests.</p>
+          <dl><dt>Target Repository</dt><dd>aya-rs/aya (main branch)</dd><dt>Upstream Reviewer</dt><dd>Tamir Duberstein (tamird)</dd><dt>Status</dt><dd>Merged into upstream main tree</dd><dt>Technical Surface</dt><dd>Preserved 4-byte <code>DEVMAP</code>/<code>DEVMAP_HASH</code>/<code>CPUMAP</code> layouts in <code>aya/src/bpf.rs</code>, <code>dev_map.rs</code>, and <code>test/integration-test/</code>.</dd></dl>
+        </article>
         <article class="case rv" id="pr-36800" data-g="merged">
           <div class="case-top"><span class="status">Officially merged upstream</span><a class="tlink" href="https://github.com/bitcoin/bitcoin/pull/36800" target="_blank" rel="noopener">Pull Request #36800 <i class="arr ne"></i></a></div>
           <h2>Bitcoin Core: 16-bit Big-Endian NAT-PMP Result Code Parsing in PCP Fallback</h2>
